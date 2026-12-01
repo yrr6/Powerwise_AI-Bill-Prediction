@@ -1,0 +1,120 @@
+{
+  "next_month_kwh": {
+    "cv": {
+      "Ridge": 0.7616,
+      "RandomForest": 0.9067,
+      "GradientBoosting": 0.9258
+    },
+    "baselines": {
+      "Last month's kWh": {
+        "MAE": 34.39,
+        "RMSE": 65.13,
+        "R2": 0.9041,
+        "MAPE_%": 16.2
+      },
+      "6-month average": {
+        "MAE": 102.17,
+        "RMSE": 176.8,
+        "R2": 0.2935,
+        "MAPE_%": 44.6
+      }
+    },
+    "model": "GradientBoosting",
+    "train_kwh": {
+      "MAE": 5.43,
+      "RMSE": 8.14,
+      "R2": 0.9984,
+      "MAPE_%": 2.22
+    },
+    "test_kwh": {
+      "MAE": 24.5,
+      "RMSE": 36.09,
+      "R2": 0.9706,
+      "MAPE_%": 11.98
+    },
+    "test_bill_bdt": {
+      "MAE": 301.5,
+      "RMSE": 522.84,
+      "R2": 0.9655,
+      "MAPE_%": 14.31
+    },
+    "test_bill_direct_model": {
+      "MAE": 312.37,
+      "RMSE": 541.55,
+      "R2": 0.963,
+      "MAPE_%": 14.93
+    },
+    "evaluation_kwh": {
+      "MAE": 22.56,
+      "RMSE": 35.61,
+      "R2": 0.9701,
+      "MAPE_%": 10.0
+    },
+    "evaluation_bill_bdt": {
+      "MAE": 269.34,
+      "RMSE": 448.66,
+      "R2": 0.9728,
+      "MAPE_%": 12.7
+    },
+    "relative_error_80pct": 0.1644
+  },
+  "next_week_kwh": {
+    "cv": {
+      "Ridge": 0.7364,
+      "RandomForest": 0.8846,
+      "GradientBoosting": 0.9021
+    },
+    "baselines": {
+      "Last week's kWh": {
+        "MAE": 7.61,
+        "RMSE": 14.78,
+        "R2": 0.9039,
+        "MAPE_%": 15.94
+      },
+      "4-week average": {
+        "MAE": 8.11,
+        "RMSE": 14.32,
+        "R2": 0.9098,
+        "MAPE_%": 16.3
+      }
+    },
+    "model": "GradientBoosting",
+    "train_kwh": {
+      "MAE": 1.42,
+      "RMSE": 2.11,
+      "R2": 0.9978,
+      "MAPE_%": 2.62
+    },
+    "test_kwh": {
+      "MAE": 6.14,
+      "RMSE": 9.59,
+      "R2": 0.9596,
+      "MAPE_%": 13.76
+    },
+    "test_bill_bdt": {
+      "MAE": 75.81,
+      "RMSE": 146.45,
+      "R2": 0.9463,
+      "MAPE_%": 16.18
+    },
+    "test_bill_direct_model": {
+      "MAE": 73.87,
+      "RMSE": 136.42,
+      "R2": 0.9534,
+      "MAPE_%": 16.32
+    },
+    "evaluation_kwh": {
+      "MAE": 6.48,
+      "RMSE": 9.47,
+      "R2": 0.958,
+      "MAPE_%": 11.53
+    },
+    "evaluation_bill_bdt": {
+      "MAE": 80.83,
+      "RMSE": 129.77,
+      "R2": 0.9539,
+      "MAPE_%": 14.86
+    },
+    "relative_error_80pct": 0.1932
+  }
+}
